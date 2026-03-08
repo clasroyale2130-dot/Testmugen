@@ -1,0 +1,73 @@
+body{
+  background-color: black ;
+  }
+
+.text{
+  
+
+  font-family: "Bitcount Prop Double Ink", system-ui;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0,
+    "SZP1" 0,
+    "SZP2" 0,
+    "XPN1" 0,
+    "XPN2" 0,
+    "YPN1" 0,
+    "YPN2" 0;
+  margin-top: 150px;
+  margin-left: 850px;
+  font-size: 230px;
+  color: white;
+  position: absolute;
+}
+.text1{
+  margin-top: 650px;
+  margin-left: -1250px;
+  font-size: 230px;
+  border-radius: 30px;
+  color: blue;
+  position: absolute;
+}
+.text2{
+  margin-top: 1950px;
+  margin-left: -150px;
+  font-size: 230px;
+  border-radius: 30px;
+  color: blue;
+  position: absolute;
+}
+.text3{
+  margin-top: 3450px;
+  margin-left: -1250px;
+  font-size: 230px;
+  border-radius: 30px;
+  color: blue;
+  position: absolute;
+}
+.imagem{
+  width:1120px;
+  height: 1120px;
+  margin-top: 450px;
+  margin-left: -550px;
+  position: absolute;
+}
+.imagem1{
+  width:1120px;
+  height: 1120px;
+  margin-top: 1750px;
+  margin-left: -1550px;
+  position: absolute;
+}
+.imagem2{
+  width:920px;
+  height: 920px;
+  margin-top: 2850px;
+  margin-left: -550px;
+  position: absolute;
+}
